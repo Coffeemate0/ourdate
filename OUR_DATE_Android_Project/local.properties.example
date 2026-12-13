@@ -1,0 +1,5 @@
+# Optional local overrides. The app is already configured with the project's
+# Supabase URL and publishable key in gradle.properties.
+# Never put a Supabase secret/service_role key in this file or in the Android app.
+SUPABASE_URL=https://ophzuwnhdipbsywxjrwj.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_REPLACE_WITH_YOUR_PUBLISHABLE_KEY

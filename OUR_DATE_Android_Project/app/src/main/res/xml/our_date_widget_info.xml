@@ -1,0 +1,10 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="320dp"
+    android:minHeight="160dp"
+    android:minResizeWidth="240dp"
+    android:minResizeHeight="120dp"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_our_date"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/widget_description" />
